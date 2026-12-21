@@ -5,11 +5,11 @@
 
 🔧 𝗧𝗲𝗰𝗵 𝗦𝘁𝗮𝗰𝗸:
 
-𝗟𝗮𝗻𝗴𝘂𝗮𝗴𝗲𝘀: C, HTML, CSS, JavaScript
+𝗟𝗮𝗻𝗴𝘂𝗮𝗴𝗲𝘀: C, SQL, HTML, CSS, JavaScript, Python
 
 𝗙𝗿𝗮𝗺𝗲𝘄𝗼𝗿𝗸𝘀 & 𝗟𝗶𝗯𝗿𝗮𝗿𝗶𝗲𝘀: React.js, Bootstrap, Tailwind CSS
 
-𝗧𝗼𝗼𝗹𝘀 & 𝗣𝗹𝗮𝘁𝗳𝗼𝗿𝗺𝘀: Git, GitHub, VS Code, Figma
+𝗧𝗼𝗼𝗹𝘀 & 𝗣𝗹𝗮𝘁𝗳𝗼𝗿𝗺𝘀: Git, GitHub, VS Code, Figma, MySQL, PyCharm
 
 🚀 𝗪𝗵𝗮𝘁 𝗜 𝗗𝗼:
 
@@ -23,7 +23,7 @@ Strengthen my JavaScript & React skills
 Explore back-end development to become full-stack
 Contribute to open-source projects.
 
-𝗦𝗸𝗶𝗹𝗹𝘀: C / HTML / CSS / JavaScript
+𝗦𝗸𝗶𝗹𝗹𝘀: C / SQL / HTML / CSS / JavaScript / Python
 
 - 🔭 I’m currently working on My personal portfolio website. 
 - 🌱 I’m currently learning "JavaScript" and "C" Programming. 
