@@ -26,7 +26,7 @@ Contribute to open-source projects.
 𝗦𝗸𝗶𝗹𝗹𝘀: C / SQL / HTML / CSS / JavaScript / Python
 
 - 🔭 I’m currently working on My personal portfolio website. 
-- 🌱 I’m currently learning "JavaScript" and "C" Programming. 
+- 🌱 I’m currently learning "Python" and "C" Programming. 
 - 👯 I’m looking to collaborate on GitHub.
 - 🤔 I’m looking for help with Improving my coding logic and debugging skills. 
 - 💬 Ask me about Web DevelWeb development, HTML, CSS or beginner-friendly coding tips.opment.
